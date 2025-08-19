@@ -25,7 +25,7 @@ def play_point(point: int) -> tuple[int, bool]:
         if last_roll == point:
             return num_rolls, True
 
-# play_until_loss records the number of rolls that occur before a crap out       
+# play_until_loss records the number of rolls that occur before a loss      
 def play_until_loss(point: int) -> int:
     num_rolls = 0
     while True:
@@ -56,5 +56,5 @@ if __name__ == "__main__":
         total_rolls_on_point += play_until_loss(point)
 
     print("Point: ", point)
-    print("Average # of rolls before crapping out = ", total_rolls_on_point / losses)
+    print("Average # of rolls before losing = ", total_rolls_on_point / losses)
     exit(0)
